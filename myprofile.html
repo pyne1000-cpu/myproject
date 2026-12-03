@@ -92,6 +92,43 @@
         .secondary {
             background-color: var(--secondary-color);
         }
+        section {
+            padding: 3em min(2em,15%);
+            background-color: var(--color-2);
+            text-align: center;
+        }
+        h2 {
+            font-size: 2rem;
+        }
+        section p {
+            margin-top: 1em;
+            font-size: 1.25rem;
+        }
+        section #my-work {
+            background-color: var(--color-3);
+        }
+        .grid-container {
+            margin-top: 3em;
+            margin-bottom: 3em;
+            display: grid;
+            width: 100%;
+            grid-template-columns: repeat(6,1fr);
+            grid-template-rows: 1fr,1fr;
+            grid-template-areas: 
+            "img1 img1 img1 img1 img2 img3"
+            "img1 img1 img1 img1 img4 img5";
+            gap: 1em;
+        }
+        .grid-container img {
+            height: 100%;
+            width: 100%;
+            border-radius: .5em;
+            transition: 100ms ease;
+            object-fit: cover;
+        }
+        .grid-container img:hover {
+            scale: 1.05;
+        }
     </style>
 </head>
 <body>
@@ -114,15 +151,26 @@
                 <a href="#my-work" class="cta-button secondary">See my Work</a>
             </div>
         </div>
-        <section>
-            <div class="flex-container">
-                <div class="text-container">
-                    <h2>How I can help you</h2>
-                    <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.</p>
-                </div>
-                <img src="" alt="">
-            </div>
-        </section>
     </header>
+    <section>
+        <div class="flex-container">
+            <div class="text-container">
+                <h2>How I can help you</h2>
+                <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.</p>
+            </div>
+            <img width="350px" src="./img/dev-img-2.svg" alt="">
+        </div>
+    </section>
+    <section id="my-work">
+        <h2>Some Photos At Work</h2>
+        <div class="grid-container">
+            <img style="grid-area: img1;" src="./img/img1.jpg">
+            <img style="grid-area: img2;" src="./img/img2.jpg">
+            <img style="grid-area: img3;" src="./img/img3.jpg">
+            <img style="grid-area: img4;" src="./img/img4.jpg">
+            <img style="grid-area: img5;" src="./img/pyne.jpg">
+        </div>
+        <a href="" class="cta-button">More on my Instagram</a>
+    </section>
 </body>
 </html>
