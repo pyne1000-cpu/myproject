@@ -129,6 +129,67 @@
         .grid-container img:hover {
             scale: 1.05;
         }
+        details {
+            background-color: var(--base-color);
+            margin-top: 1em;
+            border-radius: .25em;
+        }
+        details summary {
+            font-size: 1.25em;
+            font-weight: 500;
+            padding: 1em;
+        }
+        details p{
+            font-size: 1em;
+            padding: 0 2em 2em 2em;
+        }
+        footer {
+            padding-bottom: 1.5em;
+            text-align: center;
+        }
+        footer a {
+            margin: 0 1em;
+            text-decoration: none;
+            color: var(--text-color);
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media(max-width:988px){
+            header{
+                text-align: center;
+            }
+            header .text-container{
+                padding-top: 0;    
+            }
+        }
+        @media(max-width:640px){
+            nav li {
+                display: none;
+            }
+            nav li:first-child,
+            nav li:last-child{
+                display: block;
+            }
+            header{
+                margin-top: 0;
+            }
+            .cta-button {
+                margin-top: .5em;
+                width: 100%;
+            }
+            .grid-container{
+                display: flex;
+                flex-direction: column;
+            }
+            .text-container p{
+                font-size: 1rem;
+            }
+            h2{
+                font-size: 1.5rem;
+            }
+        }
     </style>
 </head>
 <body>
@@ -172,5 +233,29 @@
         </div>
         <a href="" class="cta-button">More on my Instagram</a>
     </section>
+    <section>
+        <h2>Common Questions</h2>
+        <details>
+            <summary>how can i help you</summary>
+            <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet.</p>
+        </details>
+        <details>
+            <summary>how can i help you</summary>
+            <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet.</p>
+        </details>
+        <details>
+            <summary>how can i help you</summary>
+            <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet.</p>
+        </details>
+        <details>
+            <summary>how can i help you</summary>
+            <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet.</p>
+        </details>
+    </section>
+    <footer>
+        <a href="">LinkedIn</a>
+        <a href="#my-work">My Work</a>
+        <a href="mailto:example@gmail.com">Contact</a>
+    </footer>
 </body>
 </html>
